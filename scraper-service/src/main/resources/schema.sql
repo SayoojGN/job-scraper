@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS idx_job_unique ON job_postings (company, external_id);
